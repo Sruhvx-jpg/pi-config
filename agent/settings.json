@@ -3,15 +3,15 @@
     "npm:pi-antigravity",
     "npm:pi-subagents"
   ],
-  "lastChangelogVersion": "1.5.0",
+  "lastChangelogVersion": "1.5.2",
   "theme": "nvim-dark",
   "defaultProvider": "antigravity",
-  "defaultModel": "gemini-3.7-flash",
+  "defaultModel": "gemini-3.8-flash",
   "defaultThinkingLevel": "high",
   "subagents": {
     "agentOverrides": {
       "researcher": {
-        "model": "antigravity/gemini-3.7-flash"
+        "model": "antigravity/gemini-3.8-flash"
       },
       "evidence-auditor": {
         "model": "antigravity/gemini-3.8-flash"
@@ -23,6 +23,6 @@
   },
   "hideThinkingBlock": false,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.79.2"
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.88.1"
   }
 }

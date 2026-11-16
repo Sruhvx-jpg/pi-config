@@ -19,10 +19,10 @@
           "image"
         ],
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cacheRead": 0.025,
-          "cacheWrite": 0.1
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075,
+          "cacheWrite": 0.75
         },
         "contextWindow": 1048576,
         "maxTokens": 65536,
@@ -48,10 +48,10 @@
           "image"
         ],
         "cost": {
-          "input": 15,
-          "output": 75,
-          "cacheRead": 1.5,
-          "cacheWrite": 18.75
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
         },
         "contextWindow": 250000,
         "maxTokens": 64000,
@@ -84,35 +84,6 @@
         },
         "contextWindow": 250000,
         "maxTokens": 64000,
-        "api": "antigravity-api",
-        "provider": "antigravity",
-        "baseUrl": "https://daily-cloudcode-pa.googleapis.com"
-      },
-      {
-        "id": "gemini-4-argon-disabled",
-        "name": "Gemini 4 Argon (Antigravity)",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null,
-          "minimal": null,
-          "low": null,
-          "medium": null,
-          "high": "high",
-          "xhigh": null,
-          "max": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cacheRead": 0.025,
-          "cacheWrite": 0.1
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 65536,
         "api": "antigravity-api",
         "provider": "antigravity",
         "baseUrl": "https://daily-cloudcode-pa.googleapis.com"
@@ -167,10 +138,10 @@
               "image"
             ],
             "cost": {
-              "input": 0.1,
-              "output": 0.4,
-              "cacheRead": 0.025,
-              "cacheWrite": 0.1
+              "input": 0.75,
+              "output": 3.75,
+              "cacheRead": 0.075,
+              "cacheWrite": 0.75
             },
             "contextWindow": 1048576,
             "maxTokens": 65536
@@ -193,10 +164,10 @@
               "image"
             ],
             "cost": {
-              "input": 15,
-              "output": 75,
-              "cacheRead": 1.5,
-              "cacheWrite": 18.75
+              "input": 5,
+              "output": 25,
+              "cacheRead": 0.5,
+              "cacheWrite": 6.25
             },
             "contextWindow": 250000,
             "maxTokens": 64000
@@ -228,32 +199,6 @@
             "maxTokens": 64000
           },
           {
-            "id": "gemini-4-argon-disabled",
-            "name": "Gemini 4 Argon (Antigravity)",
-            "reasoning": true,
-            "thinkingLevelMap": {
-              "off": null,
-              "minimal": null,
-              "low": null,
-              "medium": null,
-              "high": "high",
-              "xhigh": null,
-              "max": null
-            },
-            "input": [
-              "text",
-              "image"
-            ],
-            "cost": {
-              "input": 0.1,
-              "output": 0.4,
-              "cacheRead": 0.025,
-              "cacheWrite": 0.1
-            },
-            "contextWindow": 1048576,
-            "maxTokens": 65536
-          },
-          {
             "id": "gpt-oss-120b",
             "name": "Gpt-Oss 120b (Antigravity)",
             "reasoning": true,
@@ -280,17 +225,6 @@
           }
         ],
         "routing": {
-          "gemini-4-argon-disabled": {
-            "off": "gemini-4-argon-disabled",
-            "routing": {
-              "minimal": "gemini-4-argon-disabled",
-              "low": "gemini-4-argon-disabled",
-              "medium": "gemini-4-argon-disabled",
-              "high": "gemini-4-argon-disabled",
-              "xhigh": "gemini-4-argon-disabled"
-            },
-            "defaultRequestId": "gemini-4-argon-disabled"
-          },
           "gemini-3.8-flash": {
             "off": "gemini-3.8-flash-low",
             "routing": {
@@ -302,17 +236,6 @@
             },
             "defaultRequestId": "gemini-3.8-flash-low"
           },
-          "gpt-oss-120b": {
-            "off": "gpt-oss-120b-medium",
-            "routing": {
-              "minimal": "gpt-oss-120b-medium",
-              "low": "gpt-oss-120b-medium",
-              "medium": "gpt-oss-120b-medium",
-              "high": "gpt-oss-120b-medium",
-              "xhigh": "gpt-oss-120b-medium"
-            },
-            "defaultRequestId": "gpt-oss-120b-medium"
-          },
           "claude-opus-4-6": {
             "off": "claude-opus-4-6-thinking",
             "routing": {
@@ -323,6 +246,17 @@
               "xhigh": "claude-opus-4-6-thinking"
             },
             "defaultRequestId": "claude-opus-4-6-thinking"
+          },
+          "gpt-oss-120b": {
+            "off": "gpt-oss-120b-medium",
+            "routing": {
+              "minimal": "gpt-oss-120b-medium",
+              "low": "gpt-oss-120b-medium",
+              "medium": "gpt-oss-120b-medium",
+              "high": "gpt-oss-120b-medium",
+              "xhigh": "gpt-oss-120b-medium"
+            },
+            "defaultRequestId": "gpt-oss-120b-medium"
           },
           "claude-sonnet-4-6": {
             "off": "claude-sonnet-4-6",
@@ -337,7 +271,7 @@
           }
         }
       },
-      "checkedAt": 1793780212254,
+      "checkedAt": 1794835814118,
       "modelEnums": {
         "gemini-3.6-flash-tiered": "MODEL_PLACEHOLDER_M196",
         "claude-sonnet-4-6": "MODEL_PLACEHOLDER_M35",
@@ -375,10 +309,12 @@
         "gemini-4-argon-disabled": "MODEL_PLACEHOLDER_M421",
         "gemini-4-argon-medium": "MODEL_PLACEHOLDER_M418",
         "gemini-4-argon-low": "MODEL_PLACEHOLDER_M419",
-        "gemini-4-argon-high": "MODEL_PLACEHOLDER_M417"
+        "gemini-4-argon-high": "MODEL_PLACEHOLDER_M417",
+        "gemini-4-carbon-disabled": "MODEL_PLACEHOLDER_M670",
+        "gemini-4-hydrogen-disabled": "MODEL_PLACEHOLDER_M529"
       },
       "schemaVersion": 2,
-      "credentialKey": "1c72d24fb65f40d7cc4bc89a14892a485c30376fad82752e41492c3831fa819a"
+      "credentialKey": "fce8e7fc229e81578c4720aa946d84d71e409d3db1a07d0d940672c37dedb42e"
     }
   }
 }

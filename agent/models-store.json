@@ -3,7 +3,7 @@
     "models": [
       {
         "id": "gemini-3.8-flash",
-        "name": "Gemini 3.8 Flash (Antigravity)",
+        "name": "Gemini 3.8 Flash",
         "reasoning": true,
         "thinkingLevelMap": {
           "off": null,
@@ -32,7 +32,7 @@
       },
       {
         "id": "claude-opus-4-6",
-        "name": "Claude Opus 4.6 (Antigravity)",
+        "name": "Claude Opus 4.6",
         "reasoning": true,
         "thinkingLevelMap": {
           "off": null,
@@ -61,7 +61,7 @@
       },
       {
         "id": "claude-sonnet-4-6",
-        "name": "Claude Sonnet 4.6 (Antigravity)",
+        "name": "Claude Sonnet 4.6",
         "reasoning": true,
         "thinkingLevelMap": {
           "off": null,
@@ -89,8 +89,95 @@
         "baseUrl": "https://daily-cloudcode-pa.googleapis.com"
       },
       {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075,
+          "cacheWrite": 1.5
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 262144,
+        "api": "antigravity-api",
+        "provider": "antigravity",
+        "baseUrl": "https://daily-cloudcode-pa.googleapis.com"
+      },
+      {
+        "id": "gemini-4-hydrogen-sonar",
+        "name": "Gemini 4 Hydrogen Sonar",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": null,
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075,
+          "cacheWrite": 0.75
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "api": "antigravity-api",
+        "provider": "antigravity",
+        "baseUrl": "https://daily-cloudcode-pa.googleapis.com"
+      },
+      {
+        "id": "gemini-4-hydrogen-tiered",
+        "name": "Gemini 4 Hydrogen",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": null,
+          "medium": null,
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075,
+          "cacheWrite": 0.75
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 262144,
+        "api": "antigravity-api",
+        "provider": "antigravity",
+        "baseUrl": "https://daily-cloudcode-pa.googleapis.com"
+      },
+      {
         "id": "gpt-oss-120b",
-        "name": "Gpt-Oss 120b (Antigravity)",
+        "name": "Gpt-Oss 120b",
         "reasoning": true,
         "thinkingLevelMap": {
           "off": null,
@@ -122,7 +209,7 @@
         "models": [
           {
             "id": "gemini-3.8-flash",
-            "name": "Gemini 3.8 Flash (Antigravity)",
+            "name": "Gemini 3.8 Flash",
             "reasoning": true,
             "thinkingLevelMap": {
               "off": null,
@@ -148,7 +235,7 @@
           },
           {
             "id": "claude-opus-4-6",
-            "name": "Claude Opus 4.6 (Antigravity)",
+            "name": "Claude Opus 4.6",
             "reasoning": true,
             "thinkingLevelMap": {
               "off": null,
@@ -174,7 +261,7 @@
           },
           {
             "id": "claude-sonnet-4-6",
-            "name": "Claude Sonnet 4.6 (Antigravity)",
+            "name": "Claude Sonnet 4.6",
             "reasoning": true,
             "thinkingLevelMap": {
               "off": null,
@@ -199,8 +286,86 @@
             "maxTokens": 64000
           },
           {
+            "id": "gemini-4-hydrogen",
+            "name": "Gemini 4 Hydrogen",
+            "reasoning": true,
+            "thinkingLevelMap": {
+              "off": null,
+              "minimal": null,
+              "low": "low",
+              "medium": "medium",
+              "high": "high",
+              "xhigh": "xhigh",
+              "max": null
+            },
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 1.5,
+              "output": 7.5,
+              "cacheRead": 0.075,
+              "cacheWrite": 1.5
+            },
+            "contextWindow": 1048576,
+            "maxTokens": 262144
+          },
+          {
+            "id": "gemini-4-hydrogen-sonar",
+            "name": "Gemini 4 Hydrogen Sonar",
+            "reasoning": true,
+            "thinkingLevelMap": {
+              "off": null,
+              "minimal": null,
+              "low": null,
+              "medium": null,
+              "high": "high",
+              "xhigh": null,
+              "max": null
+            },
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.75,
+              "output": 3.75,
+              "cacheRead": 0.075,
+              "cacheWrite": 0.75
+            },
+            "contextWindow": 1048576,
+            "maxTokens": 65536
+          },
+          {
+            "id": "gemini-4-hydrogen-tiered",
+            "name": "Gemini 4 Hydrogen",
+            "reasoning": true,
+            "thinkingLevelMap": {
+              "off": null,
+              "minimal": null,
+              "low": null,
+              "medium": null,
+              "high": "high",
+              "xhigh": "xhigh",
+              "max": null
+            },
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.75,
+              "output": 3.75,
+              "cacheRead": 0.075,
+              "cacheWrite": 0.75
+            },
+            "contextWindow": 1048576,
+            "maxTokens": 262144
+          },
+          {
             "id": "gpt-oss-120b",
-            "name": "Gpt-Oss 120b (Antigravity)",
+            "name": "Gpt-Oss 120b",
             "reasoning": true,
             "thinkingLevelMap": {
               "off": null,
@@ -236,6 +401,28 @@
             },
             "defaultRequestId": "gemini-3.8-flash-low"
           },
+          "gemini-4-hydrogen-sonar": {
+            "off": "gemini-4-hydrogen-sonar",
+            "routing": {
+              "minimal": "gemini-4-hydrogen-sonar",
+              "low": "gemini-4-hydrogen-sonar",
+              "medium": "gemini-4-hydrogen-sonar",
+              "high": "gemini-4-hydrogen-sonar",
+              "xhigh": "gemini-4-hydrogen-sonar"
+            },
+            "defaultRequestId": "gemini-4-hydrogen-sonar"
+          },
+          "gemini-4-hydrogen": {
+            "off": "gemini-4-hydrogen-low",
+            "routing": {
+              "minimal": "gemini-4-hydrogen-low",
+              "low": "gemini-4-hydrogen-low",
+              "medium": "gemini-4-hydrogen-medium",
+              "high": "gemini-4-hydrogen-high",
+              "xhigh": "gemini-4-hydrogen-xhigh"
+            },
+            "defaultRequestId": "gemini-4-hydrogen-low"
+          },
           "claude-opus-4-6": {
             "off": "claude-opus-4-6-thinking",
             "routing": {
@@ -247,17 +434,6 @@
             },
             "defaultRequestId": "claude-opus-4-6-thinking"
           },
-          "gpt-oss-120b": {
-            "off": "gpt-oss-120b-medium",
-            "routing": {
-              "minimal": "gpt-oss-120b-medium",
-              "low": "gpt-oss-120b-medium",
-              "medium": "gpt-oss-120b-medium",
-              "high": "gpt-oss-120b-medium",
-              "xhigh": "gpt-oss-120b-medium"
-            },
-            "defaultRequestId": "gpt-oss-120b-medium"
-          },
           "claude-sonnet-4-6": {
             "off": "claude-sonnet-4-6",
             "routing": {
@@ -268,10 +444,32 @@
               "xhigh": "claude-sonnet-4-6"
             },
             "defaultRequestId": "claude-sonnet-4-6"
+          },
+          "gemini-4-hydrogen-tiered": {
+            "off": "gemini-4-hydrogen-tiered-high",
+            "routing": {
+              "minimal": "gemini-4-hydrogen-tiered-high",
+              "low": "gemini-4-hydrogen-tiered-high",
+              "medium": "gemini-4-hydrogen-tiered-high",
+              "high": "gemini-4-hydrogen-tiered-high",
+              "xhigh": "gemini-4-hydrogen-tiered-xhigh"
+            },
+            "defaultRequestId": "gemini-4-hydrogen-tiered-high"
+          },
+          "gpt-oss-120b": {
+            "off": "gpt-oss-120b-medium",
+            "routing": {
+              "minimal": "gpt-oss-120b-medium",
+              "low": "gpt-oss-120b-medium",
+              "medium": "gpt-oss-120b-medium",
+              "high": "gpt-oss-120b-medium",
+              "xhigh": "gpt-oss-120b-medium"
+            },
+            "defaultRequestId": "gpt-oss-120b-medium"
           }
         }
       },
-      "checkedAt": 1794835814118,
+      "checkedAt": 1796046479678,
       "modelEnums": {
         "gemini-3.6-flash-tiered": "MODEL_PLACEHOLDER_M196",
         "claude-sonnet-4-6": "MODEL_PLACEHOLDER_M35",
@@ -311,7 +509,15 @@
         "gemini-4-argon-low": "MODEL_PLACEHOLDER_M419",
         "gemini-4-argon-high": "MODEL_PLACEHOLDER_M417",
         "gemini-4-carbon-disabled": "MODEL_PLACEHOLDER_M670",
-        "gemini-4-hydrogen-disabled": "MODEL_PLACEHOLDER_M529"
+        "gemini-4-hydrogen-disabled": "MODEL_PLACEHOLDER_M529",
+        "gemini-4-hydrogen-sonar": "MODEL_PLACEHOLDER_M578",
+        "gemini-4-neon-disabled": "MODEL_PLACEHOLDER_M536",
+        "gemini-4-hydrogen-high": "MODEL_PLACEHOLDER_M525",
+        "gemini-4-hydrogen-low": "MODEL_PLACEHOLDER_M527",
+        "gemini-4-hydrogen-medium": "MODEL_PLACEHOLDER_M526",
+        "gemini-4-hydrogen-tiered-high": "MODEL_PLACEHOLDER_M530",
+        "gemini-4-hydrogen-xhigh": "MODEL_PLACEHOLDER_M528",
+        "gemini-4-hydrogen-tiered-xhigh": "MODEL_PLACEHOLDER_M531"
       },
       "schemaVersion": 2,
       "credentialKey": "fce8e7fc229e81578c4720aa946d84d71e409d3db1a07d0d940672c37dedb42e"

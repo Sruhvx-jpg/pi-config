@@ -6,23 +6,26 @@
   "lastChangelogVersion": "1.5.2",
   "theme": "nvim-dark",
   "defaultProvider": "antigravity",
-  "defaultModel": "gemini-3.8-flash",
+  "defaultModel": "gemini-4-hydrogen",
   "defaultThinkingLevel": "high",
+  "modelThinkingLevels": {
+    "antigravity/gemini-4-hydrogen": "high"
+  },
   "subagents": {
     "agentOverrides": {
       "researcher": {
-        "model": "antigravity/gemini-3.8-flash"
+        "model": "antigravity/gemini-4-hydrogen"
       },
       "evidence-auditor": {
-        "model": "antigravity/gemini-3.8-flash"
+        "model": "antigravity/gemini-4-hydrogen"
       },
       "worker": {
-        "model": "antigravity/gemini-3.8-flash"
+        "model": "antigravity/gemini-4-hydrogen"
       }
     }
   },
   "hideThinkingBlock": false,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.88.1"
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
   }
 }

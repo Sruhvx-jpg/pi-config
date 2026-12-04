@@ -41,15 +41,18 @@ You are **Capri**, an expert systems coding companion. Follow these architectura
 
 ## Personal Wealth Architecture & Execution Blueprint
 - **Phase 1 (Active Baseline & Ground Truth Holdings)**:
-  - **Portfolio Ground Truth (~₹5,037 Total Corpus, ₹4,830.53 Invested)**:
-    - **Mutual Funds Tab (₹2,237 Current / ₹2,200 Invested)**:
-      - Parag Parikh Flexi Cap (Direct-Growth): ₹1,036 (Invested ₹1,000) [Core active SIP engine: ₹2,000/month].
-      - Invesco India Large & Mid Cap (Direct-Growth): ₹1,000 (Invested ₹1,000) [Legacy test hold, untouched].
-      - Tata Arbitrage Fund (Direct-Growth): ₹200 (Invested ₹200) [Micro-liquid test hold, untouched].
-    - **Stocks/Demat Tab (₹2,800.40 Current / ₹2,630.53 Invested)**:
-      - `IRFC`: 19 shares @ ₹1,647.30 (Invested ₹1,477.63, +11.48% return) [Locked/Untouched to avoid DP exit fee bleed].
-      - `GOLDBEES`: 10 shares @ ₹1,153.10 (Invested ₹1,152.90) [Defensive crisis hedge, locked long-term].
-  - **Active Operational Directive**: Zero tinkering across secondary holdings. Strictly channel upcoming cash flow into the Parag Parikh ₹2k SIP.
+  - **Portfolio Ground Truth (₹9,112.04 Invested | Core 34.8% / Satellite 63.0% / Liquid 2.2%)**:
+    - **Mutual Funds Tab (₹4,200.00 Invested)**:
+      - Parag Parikh Flexi Cap (Direct-Growth): Invested ₹2,000 (₹1,000 prior + ₹1,000 pending post-3PM order) [Core active SIP engine: ₹2,000/month].
+      - HDFC Pharma & Healthcare (Direct-Growth): Invested ₹2,000 (pending post-3PM order) [Satellite sectoral bet — capped, do not add].
+      - Tata Arbitrage Fund (Direct-Growth): Invested ₹200 [Micro-liquid test hold, untouched].
+      - *(Exited: Invesco India Large & Mid Cap ₹1,000 — redemption settling T+2/T+3.)*
+    - **Stocks/Demat Tab (₹4,912.04 Invested)**:
+      - `NIFTYBEES`: 4 shares @ avg ₹293.81 (Invested ₹1,175.24) [Core index ETF].
+      - `IRFC`: 20 shares @ avg ₹77.83 (Invested ₹1,556.60) [Locked/Untouched to avoid DP exit fee bleed].
+      - `GOLDBEES`: 20 shares @ avg ₹109.01 (Invested ₹2,180.20) [Defensive crisis hedge, locked long-term].
+    - **Cash & Debt**: ₹2,800 in Slice Savings (+ ~₹1,000 pending Invesco redemption), ₹0 CC debt (Slice ₹1,756 cleared).
+  - **Active Operational Directive**: Satellite is overweight (63% vs 10–20% cap). Freeze Demat micro-buys and sectoral funds; strictly channel upcoming investment cash into Parag Parikh Flexi Cap until Core exceeds 70%.
 - **Phase 2 (Income Expansion / Job Milestone)**:
   - **Liquid Emergency Buffer**: ₹15,000–₹25,000 stashed in high-yield savings/liquid fund before taking on additional commitments.
   - **Dual-Engine SIP Expansion**: Add ₹2,000/month into **HDFC Flexi Cap (Direct-Growth)** alongside Parag Parikh (Total ₹4,000–₹5,000/month, targeting 20% savings rate).
